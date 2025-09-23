@@ -68,3 +68,15 @@ numpy – numerical computations
 matplotlib & seaborn – visualization
 
 sqlite3 – database connectivity
+
+## Future Work
+
+This project can be extended by:
+
+Expanding from SQLite to enterprise-level systems (PostgreSQL, Snowflake, etc.).
+
+Automating ETL processes with workflow tools (Apache Airflow, Prefect).
+
+Integrating with business intelligence platforms (Power BI, Tableau)
+
+~Prepared by Bradley Paul Jura Ochola ,346
